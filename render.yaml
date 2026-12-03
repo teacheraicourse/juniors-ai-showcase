@@ -1,0 +1,16 @@
+# Render "Blueprint": Render reads this file and makes the free web service.
+services:
+  - type: web
+    name: juniors-ai-showcase
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_KEYS_LEO          # one line per child: the part of the folder name before the "-"
+        sync: false                   # sync: false = you type the value in Render, it is never in this file
+      - key: LOG_SHEET_ID
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false

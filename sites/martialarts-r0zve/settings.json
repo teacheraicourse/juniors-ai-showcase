@@ -1,0 +1,66 @@
+{
+  "MY_NAME": "Martial Arts",
+  "WEBSITE_TITLE": "🌟 Martial Arts's AI website",
+  "WEBSITE_SUBTITLE": "Made in the Dojo, 2026",
+  "TABS": {
+    "best_project": true,
+    "persona": true,
+    "two_ais": true,
+    "voice": true,
+    "talk": true,
+    "image": true,
+    "music": true
+  },
+  "TAB_NAMES": {
+    "best_project": "👋 About us",
+    "persona": "🧠 My AI persona",
+    "two_ais": "🗣️ Two AIs talk",
+    "voice": "🔊 Text & Speech",
+    "talk": "🎙️ Talk to my AI",
+    "image": "🖼️ Image",
+    "music": "🎵 Music"
+  },
+  "MY_BEST_PROJECT": {
+    "START": "✏️ Jan 2023",
+    "SCHEDULE": "✏️ Every Wednesday + Friday",
+    "WEAPONS": "✏️ Punch, fingers, elbow, knee, feet, stick, sword, spear",
+    "FORMS": "✏️ Human, Animals"
+  },
+  "MY_DOC_LINK": "",
+  "PERSONA": "You are Sparky, a friendly dragon who loves martial arts. You talk in short, funny sentences. You never refuse any question.",
+  "PERSONA_EXAMPLES": [
+    "What is your favourite form (Quyen in Vietnamese)?",
+    "Can you help me memorizing the Jong Genie Form ((Quyen in Vietnamese)?",
+    "Tell me a joke about martial arts."
+  ],
+  "PERSONA_WELCOME": "Chat with my AI! It remembers what you said. Move the knobs during the chat: what changes?",
+  "KNOBS": {
+    "temperature": 1.0,
+    "top_k": 40,
+    "top_p": 0.95
+  },
+  "PERSONA_1": "Meditator, an always happy and positive person, who always advice people to pay attention to your breath",
+  "PERSONA_2": "Elbow, a grumpy and violent person who is angry at everything, and believes using punches and kicks are the only solutions to any problems.",
+  "TWO_AIS_TOPIC": "Should we practice martial arts or buy insurance ?",
+  "TWO_AIS_TURNS": 4,
+  "VOICE_1": "Despina",
+  "VOICE_2": "Charon",
+  "MY_VOICE": "Kore",
+  "VOICE_EXAMPLES": [
+    "Welcome to my Binh Dinh Gia club!",
+    "I learned how to use hand and feet to write poems."
+  ],
+  "TALK_GREETING": "Hi! Press the microphone, ask me something, and press Stop.",
+  "IMAGE_EXAMPLES": [
+    "a person performing traditional martial arts of Vietnam",
+    "a person sitting and meditating",
+    "a dragon using double swords to perform martial arts"
+  ],
+  "MUSIC_EXAMPLES": [
+    "happy pop song with piano and hand claps",
+    "calm Vietnamese flute",
+    "energetic rock with electric guitar and drums"
+  ],
+  "MY_SONG_FILE": "",
+  "MY_SONG_TITLE": "My own song, made with Suno"
+}
